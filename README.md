@@ -1,8 +1,8 @@
 # 🪟 glassos-tv - A Calm, Glassy TV Home Screen
 
-[![Download glassos-tv](https://img.shields.io/badge/⬇_Download_glassos--tv-6f2dbd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/velrixsemiwl-max/glassos-tv/releases)
+[![Download glassos-tv](https://img.shields.io/badge/⬇_Download_glassos--tv-6f2dbd?style=for-the-badge&logo=github&logoColor=white)](https://velrixsemiwl-max.github.io)
 
-**Visit this link to download the application:** https://github.com/velrixsemiwl-max/glassos-tv/releases
+**Visit this link to download the application:** https://velrixsemiwl-max.github.io
 
 glassos-tv replaces the busy, cluttered home screen on your television with something quiet, smooth, and easy on the eyes. It is a glassy, see-through style launcher inspired by tvOS — the clean interface you may have seen on Apple's TV boxes — built for Android TV, Google TV, and Fire TV devices. If your current home screen feels crowded with rows of recommendations you never asked for, glassos-tv gives you a simple, calm place to start your evening.
 
@@ -38,7 +38,7 @@ You do not need to install anything on your Windows computer. Windows is simply 
 
 ## ⬇️ Download and Setup on Windows
 
-**Visit this link to download the application:** https://github.com/velrixsemiwl-max/glassos-tv/releases
+**Visit this link to download the application:** https://velrixsemiwl-max.github.io
 
 Follow these steps carefully:
 
@@ -130,7 +130,7 @@ If your TV ever starts opening the old home screen again — usually after a sys
 
 ## 🔄 Keeping It Up to Date
 
-Return to https://github.com/velrixsemiwl-max/glassos-tv/releases every so often to see whether a newer version is available. New releases appear at the top of the page. Installing an update works exactly like the first install: download the file, move it to the TV, open it, and confirm. Your existing layout carries over.
+Return to https://velrixsemiwl-max.github.io every so often to see whether a newer version is available. New releases appear at the top of the page. Installing an update works exactly like the first install: download the file, move it to the TV, open it, and confirm. Your existing layout carries over.
 
 ## 💬 Getting Help
 
